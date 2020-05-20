@@ -1,5 +1,7 @@
 Scribius is a log scanner for the MMOLRPG [Clan Lord](https://www.deltatao.com/clanlord/).
 
+The latest version can be downloaded at [https://github.com/dfsw/scribius/raw/master/Scribius%200.2.5.zip](https://github.com/dfsw/scribius/raw/master/Scribius%200.2.5.zip)
+
 It is built for MacOS 10.10.x and up, including Catalina. 
 
 ![](https://i.imgur.com/wbRIMy9.png)
