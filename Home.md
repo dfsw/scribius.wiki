@@ -57,3 +57,8 @@ Change Log
  - Better lasty detection
  - Failing to detect any characters will prompt the user to save a debug log file (on Rescan All only)
  - Fixed an issue not showing ranks that you never trained but had effective ranks in
+
+    0.2.6b
+ - Fixed a crash that would cause people who used time stamps to not be able to add characters
+ - Fixed several possible crashes while scanning
+ - Fixed a bug that might(probably would) count bulk ranks twice if you rescan the same log files
