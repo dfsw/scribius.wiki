@@ -2,6 +2,11 @@ Scribius is a log scanner for the MMOLRPG [Clan Lord](https://www.deltatao.com/c
 
 The latest version (0.2.6b) can be downloaded at [https://github.com/dfsw/scribius/raw/master/Scribius%200.2.6.zip](https://github.com/dfsw/scribius/raw/master/Scribius%200.2.6.zip)
 
+  Latest Changes  0.2.6b
+ - Fixed a crash that would cause people who used time stamps to not be able to add characters
+ - Fixed several possible crashes while scanning
+ - Fixed a bug that might(probably would) count bulk ranks twice if you rescan the same log files
+
 It is built for MacOS 10.10.x and up, including Catalina. 
 
 ![](https://i.imgur.com/wbRIMy9.png)
