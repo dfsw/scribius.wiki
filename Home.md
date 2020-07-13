@@ -1,6 +1,6 @@
 Scribius is a log scanner for the MMOLRPG [Clan Lord](https://www.deltatao.com/clanlord/).
 
-The latest version (0.2.6b) can be downloaded at [https://github.com/dfsw/scribius/raw/master/Scribius%200.2.6.zip](https://github.com/dfsw/scribius/raw/master/Scribius%200.2.6.zip)
+The latest version (0.2.6b) can be downloaded at [https://github.com/dfsw/scribius/raw/master/Scribius%200.2.7.zip](https://github.com/dfsw/scribius/raw/master/Scribius%200.2.7.zip)
 
    Latest Changes 0.2.7b
  - Effective Duvin now takes into account Goss training bonuses
