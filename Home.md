@@ -1,19 +1,22 @@
 Scribius is a log scanner for the MMOLRPG [Clan Lord](https://www.deltatao.com/clanlord/).
 
-The latest version (0.2.7b) can be downloaded at [https://github.com/dfsw/scribius/raw/master/Scribius%200.2.7.zip](https://github.com/dfsw/scribius/raw/master/Scribius%200.2.7.zip)
+The latest version (0.2.8b) can be downloaded at [https://github.com/dfsw/scribius/raw/master/Scribius%200.2.8.zip](https://github.com/dfsw/scribius/raw/master/Scribius%200.2.8.zip)
 
-   Latest Changes 0.2.7b
- - Effective Duvin now takes into account Goss training bonuses
- - Numerous improvements to log scanning, presentation and functionality
- - Darkstone uses have been replaced with Shadow Bell usage and break rates. (please complain if you still find value in knowing your darkstone uses)
- - Support for pet rank tracking
- - Support for pet coin level detection
- - Vala Loack ranks are tracked properly now
- - Added levels for a couple of barbershop creatures, more to come
- - Updated Bodrus, Mentus, Spiritus with their Master titles, which fixes an issue with bulk ranks not showing up properly
- 
- ** You will want to do a full rescan to support pets and fix issues with Master trainers and Vala Loack
-
+0.2.8b
+ - Should crash less if we find something unexpected.
+ - Fixed an issue that prevented shadow bell breaking percentage from showing up
+ - Fixed a bug that would show the incorrect effective ranks total when entering a new modified rank
+ - Fixed another bug that would show incorrect effective ranks when scanning new logs
+ - Effective histia now takes into account histia earned through Rodnus
+ - Should now better detect young blood mages
+ - Added ability to save debug logs when a recoverable error occurs
+ - Fix for modified ranks using the three "Master" trainers.
+ - Fix for some very old logs having missing ranks in them because the format on those rank messages has changed over time
+ - Various pet tracking fixes
+ - Monsters with a ' in the name should be happier
+ - Some improvements to the reliability of lasty detection
+ - Captured creatures (circle test) now behave as they should
+  
 It is built for MacOS 10.10.x and up, including Catalina. 
 
 ![](https://i.imgur.com/wbRIMy9.png)
