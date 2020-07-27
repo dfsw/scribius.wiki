@@ -1,21 +1,18 @@
 Scribius is a log scanner for the MMOLRPG [Clan Lord](https://www.deltatao.com/clanlord/).
 
-The latest version (0.2.8b) can be downloaded at [https://github.com/dfsw/scribius/raw/master/Scribius%200.2.8.zip](https://github.com/dfsw/scribius/raw/master/Scribius%200.2.8.zip)
+The latest version (0.3.0b) can be downloaded at [https://github.com/dfsw/scribius/raw/master/Scribius%200.3.0.zip](https://github.com/dfsw/scribius/raw/master/Scribius%200.3.0.zip)
 
-0.2.8b
- - Should crash less if we find something unexpected.
- - Fixed an issue that prevented shadow bell breaking percentage from showing up
- - Fixed a bug that would show the incorrect effective ranks total when entering a new modified rank
- - Fixed another bug that would show incorrect effective ranks when scanning new logs
- - Effective histia now takes into account histia earned through Rodnus
- - Should now better detect young blood mages
- - Added ability to save debug logs when a recoverable error occurs
- - Fix for modified ranks using the three "Master" trainers.
- - Fix for some very old logs having missing ranks in them because the format on those rank messages has changed over time
- - Various pet tracking fixes
- - Monsters with a ' in the name should be happier
- - Some improvements to the reliability of lasty detection
- - Captured creatures (circle test) now behave as they should
+ 0.3.0b
+ - Major code refactor to make things more stable and faster
+ - We know understand and properly handle raven kills.
+ - We no longer let exiles fake being pets by using certain key words in /actions, take that Shaky's pet Arod.
+ - Rodnus ranks now count towards effective rank totals
+ - Fixed an internal bug dealing with coin level that no one would of ever noticed but it doesnt happen anymore
+ - Cleaned up monsters and coin level things, should hopefully see less unknown levels on things
+ - Lastys during befriend counting now show a Q if you are qualified for Morph or NQ if you are not qualifed for morph
+ - Characters are now listed in alphabetical order
+ - Trainers are now listed in alphabetical order
+ 
   
 It is built for MacOS 10.10.x and up, including Catalina. 
 
@@ -89,3 +86,18 @@ Change Log
  - Updated Bodrus, Mentus, Spiritus with their Master titles, which fixes an issue with bulk ranks not showing up properly
  
  ** You will want to do a full rescan to support pets and fix issues with Master trainers and Vala Loack
+
+0.2.8b
+ - Should crash less if we find something unexpected.
+ - Fixed an issue that prevented shadow bell breaking percentage from showing up
+ - Fixed a bug that would show the incorrect effective ranks total when entering a new modified rank
+ - Fixed another bug that would show incorrect effective ranks when scanning new logs
+ - Effective histia now takes into account histia earned through Rodnus
+ - Should now better detect young blood mages
+ - Added ability to save debug logs when a recoverable error occurs
+ - Fix for modified ranks using the three "Master" trainers.
+ - Fix for some very old logs having missing ranks in them because the format on those rank messages has changed over time
+ - Various pet tracking fixes
+ - Monsters with a ' in the name should be happier
+ - Some improvements to the reliability of lasty detection
+ - Captured creatures (circle test) now behave as they should
