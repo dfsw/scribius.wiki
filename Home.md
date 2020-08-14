@@ -1,18 +1,20 @@
 Scribius is a log scanner for the MMOLRPG [Clan Lord](https://www.deltatao.com/clanlord/).
 
-The latest version (0.3.0b) can be downloaded at [https://github.com/dfsw/scribius/raw/master/Scribius%200.3.0.zip](https://github.com/dfsw/scribius/raw/master/Scribius%200.3.0.zip)
+The latest version (0.3.1b) can be downloaded at [https://github.com/dfsw/scribius/raw/master/Scribius%200.3.1.zip](https://github.com/dfsw/scribius/raw/master/Scribius%200.3.1.zip)
 
- 0.3.0b
- - Major code refactor to make things more stable and faster
- - We know understand and properly handle raven kills.
- - We no longer let exiles fake being pets by using certain key words in /actions, take that Shaky's pet Arod.
- - Rodnus ranks now count towards effective rank totals
- - Fixed an internal bug dealing with coin level that no one would of ever noticed but it doesnt happen anymore
- - Cleaned up monsters and coin level things, should hopefully see less unknown levels on things
- - Lastys during befriend counting now show a Q if you are qualified for Morph or NQ if you are not qualifed for morph
- - Characters are now listed in alphabetical order
- - Trainers are now listed in alphabetical order
+  0.3.1b
+ - Users with multicore machines should see massive speed improvements in the area for 2-8x faster scanning
+ - Log searching now includes an option to search through player and NPC speech (or ignore speech as the default)
+ - Fixed a bug that would confuse players /actions Grows Much Stronger! as a pet rank
+ - Better support for monsters with a "The" in their name
+ - Filter functionality added to kill table
+ - Fixed a bug that could make some ranks disappear on scan new logs if you have a modified rank associated with it
+ - Fixed a bug that didnt understand trying to over bulk train with pathfinding books. (You have completed what you can without consulting)
+ - Fixed a bug that would miscalculate the number of lastys remaining on low number of a lot messages.
+ - Trainer info added for Master Janis’ Mental Mysteries
+ - Fixed a bug that was preventing Loomva ranks from scanning properly
  
+ Recommend a full rescan if you have encountered any of these issues
   
 It is built for MacOS 10.10.x and up, including Catalina. 
 
@@ -101,3 +103,15 @@ Change Log
  - Monsters with a ' in the name should be happier
  - Some improvements to the reliability of lasty detection
  - Captured creatures (circle test) now behave as they should
+
+ 0.3.0b
+ - Major code refactor to make things more stable and faster
+ - We know understand and properly handle raven kills.
+ - We no longer let exiles fake being pets by using certain key words in /actions, take that Shaky's pet Arod.
+ - Rodnus ranks now count towards effective rank totals
+ - Fixed an internal bug dealing with coin level that no one would of ever noticed but it doesnt happen anymore
+ - Cleaned up monsters and coin level things, should hopefully see less unknown levels on things
+ - Lastys during befriend counting now show a Q if you are qualified for Morph or NQ if you are not qualifed for morph
+ - Characters are now listed in alphabetical order
+ - Trainers are now listed in alphabetical order
+ 
