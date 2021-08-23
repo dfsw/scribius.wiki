@@ -1,6 +1,6 @@
 Scribius is a log scanner for the MMOLRPG [Clan Lord](https://www.deltatao.com/clanlord/).
 
-The latest version (0.3.1b) can be downloaded at [https://github.com/dfsw/scribius/raw/master/Scribius%200.3.1.zip](https://github.com/dfsw/scribius/raw/master/Scribius%200.3.2.zip)
+The latest version (0.3.2b) can be downloaded at [https://github.com/dfsw/scribius/raw/master/Scribius%200.3.2.zip](https://github.com/dfsw/scribius/raw/master/Scribius%200.3.2.zip)
 
  0.3.2b
  - Fixed a bug that was preventing certain bulk training to be counted properly
