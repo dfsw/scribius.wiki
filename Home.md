@@ -5,7 +5,7 @@ The latest version (0.3.2b) can be downloaded at [https://github.com/dfsw/scribi
  0.3.2b
  - Fixed a bug that was preventing certain bulk training to be counted properly
  - Loovma Geer now knows his own name, same with Skea Brightfur and Dentir Longtooth
- - Updated forumlas for Hardia (spoiler it sucks more)
+ - Updated formulas for Hardia (spoiler it sucks more)
  - Radium was missing from our trainer list so that has been added.
  - Fixed a bug that would incorrectly add bulk training ranks to traditional training ranks
  - Added assorted new monsters to the directory
