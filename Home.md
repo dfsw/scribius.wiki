@@ -1,18 +1,18 @@
 Scribius is a log scanner for the MMOLRPG [Clan Lord](https://www.deltatao.com/clanlord/).
 
-The latest version (0.3.1b) can be downloaded at [https://github.com/dfsw/scribius/raw/master/Scribius%200.3.1.zip](https://github.com/dfsw/scribius/raw/master/Scribius%200.3.1.zip)
+The latest version (0.3.1b) can be downloaded at [https://github.com/dfsw/scribius/raw/master/Scribius%200.3.1.zip](https://github.com/dfsw/scribius/raw/master/Scribius%200.3.2.zip)
 
-  0.3.1b
- - Users with multicore machines should see massive speed improvements in the area for 2-8x faster scanning
- - Log searching now includes an option to search through player and NPC speech (or ignore speech as the default)
- - Fixed a bug that would confuse players /actions Grows Much Stronger! as a pet rank
- - Better support for monsters with a "The" in their name
- - Filter functionality added to kill table
- - Fixed a bug that could make some ranks disappear on scan new logs if you have a modified rank associated with it
- - Fixed a bug that didnt understand trying to over bulk train with pathfinding books. (You have completed what you can without consulting)
- - Fixed a bug that would miscalculate the number of lastys remaining on low number of a lot messages.
- - Trainer info added for Master Janis’ Mental Mysteries
- - Fixed a bug that was preventing Loomva ranks from scanning properly
+ 0.3.2b
+ - Fixed a bug that was preventing certain bulk training to be counted properly
+ - Loovma Geer now knows his own name, same with Skea Brightfur and Dentir Longtooth
+ - Updated forumlas for Hardia (spoiler it sucks more)
+ - Radium was missing from our trainer list so that has been added.
+ - Fixed a bug that would incorrectly add bulk training ranks to traditional training ranks
+ - Added assorted new monsters to the directory
+ - Stability enhancements
+ - Fixed a bug that was preventing casino winnings (and losing) from showing
+
+
  
  Recommend a full rescan if you have encountered any of these issues
   
@@ -115,3 +115,14 @@ Change Log
  - Characters are now listed in alphabetical order
  - Trainers are now listed in alphabetical order
  
+  0.3.1b
+ - Users with multicore machines should see massive speed improvements in the area for 2-8x faster scanning
+ - Log searching now includes an option to search through player and NPC speech (or ignore speech as the default)
+ - Fixed a bug that would confuse players /actions Grows Much Stronger! as a pet rank
+ - Better support for monsters with a "The" in their name
+ - Filter functionality added to kill table
+ - Fixed a bug that could make some ranks disappear on scan new logs if you have a modified rank associated with it
+ - Fixed a bug that didnt understand trying to over bulk train with pathfinding books. (You have completed what you can without consulting)
+ - Fixed a bug that would miscalculate the number of lastys remaining on low number of a lot messages.
+ - Trainer info added for Master Janis’ Mental Mysteries
+ - Fixed a bug that was preventing Loomva ranks from scanning properly
