@@ -1,6 +1,6 @@
 Scribius is a log scanner for the MMOLRPG [Clan Lord](https://www.deltatao.com/clanlord/).
 
-The latest version (0.3.2b) can be downloaded at [https://github.com/dfsw/scribius/blob/master/Scribius%200.3.4.zip](https://github.com/dfsw/scribius/blob/master/Scribius%200.3.4.zip)
+The latest version (0.3.4b) can be downloaded at [https://github.com/dfsw/scribius/blob/master/Scribius%200.3.4.zip](https://github.com/dfsw/scribius/blob/master/Scribius%200.3.4.zip)
 
  0.3.4b
  - Added new monster coin values
