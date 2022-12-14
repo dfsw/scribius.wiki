@@ -1,17 +1,12 @@
 Scribius is a log scanner for the MMOLRPG [Clan Lord](https://www.deltatao.com/clanlord/).
 
-The latest version (0.3.2b) can be downloaded at [https://github.com/dfsw/scribius/raw/master/Scribius%200.3.2.zip](https://github.com/dfsw/scribius/raw/master/Scribius%200.3.2.zip)
+The latest version (0.3.2b) can be downloaded at [https://github.com/dfsw/scribius/blob/master/Scribius%200.3.4.zip](https://github.com/dfsw/scribius/blob/master/Scribius%200.3.4.zip)
 
- 0.3.2b
- - Fixed a bug that was preventing certain bulk training to be counted properly
- - Loovma Geer now knows his own name, same with Skea Brightfur and Dentir Longtooth
- - Updated formulas for Hardia (spoiler it sucks more)
- - Radium was missing from our trainer list so that has been added.
- - Fixed a bug that would incorrectly add bulk training ranks to traditional training ranks
- - Added assorted new monsters to the directory
- - Stability enhancements
- - Fixed a bug that was preventing casino winnings (and losing) from showing
-
+ 0.3.4b
+ - Added new monster coin values
+ - Fane bosses now properly scan
+ - Shieldstone usage and breakage is now tracked for Champions, Rangers, and Bloodmages (a full refresh is required)
+ 
 
  
  Recommend a full rescan if you have encountered any of these issues
@@ -126,3 +121,13 @@ Change Log
  - Fixed a bug that would miscalculate the number of lastys remaining on low number of a lot messages.
  - Trainer info added for Master Janis’ Mental Mysteries
  - Fixed a bug that was preventing Loomva ranks from scanning properly
+
+ 0.3.2b
+ - Fixed a bug that was preventing certain bulk training to be counted properly
+ - Loovma Geer now knows his own name, same with Skea Brightfur and Dentir Longtooth
+ - Updated formulas for Hardia (spoiler it sucks more)
+ - Radium was missing from our trainer list so that has been added.
+ - Fixed a bug that would incorrectly add bulk training ranks to traditional training ranks
+ - Added assorted new monsters to the directory
+ - Stability enhancements
+ - Fixed a bug that was preventing casino winnings (and losing) from showing
