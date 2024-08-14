@@ -1,6 +1,10 @@
 Scribius is a log scanner for the MMOLRPG [Clan Lord](https://www.deltatao.com/clanlord/).
 
-The latest version (0.4.1b) can be downloaded at [https://raw.githubusercontent.com/dfsw/scribius/master/Scribius.dmg](https://raw.githubusercontent.com/dfsw/scribius/master/Scribius.dmg)
+The latest version (0.4.2b) can be downloaded at [https://raw.githubusercontent.com/dfsw/scribius/master/Scribius.dmg](https://raw.githubusercontent.com/dfsw/scribius/master/Scribius.dmg)
+
+0.4.2b
+ 
+ * Hotfix for Core Data Crash
  
 0.4.1b
  
