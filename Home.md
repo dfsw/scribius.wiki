@@ -1,6 +1,13 @@
 Scribius is a log scanner for the MMOLRPG [Clan Lord](https://www.deltatao.com/clanlord/).
 
-The latest version (0.4.0b) can be downloaded at [https://raw.githubusercontent.com/dfsw/scribius/master/Scribius.dmg](https://raw.githubusercontent.com/dfsw/scribius/master/Scribius.dmg)
+The latest version (0.4.1b) can be downloaded at [https://raw.githubusercontent.com/dfsw/scribius/master/Scribius.dmg](https://raw.githubusercontent.com/dfsw/scribius/master/Scribius.dmg)
+ 
+0.4.1b
+ 
+ * Woodworking trainer and support added
+ * Fix for sandboxing issue that was messing up some data
+ * Fixed a bug that could prevent lastys from being shown
+ * Easier editing of modifier ranks (select in table)
 
  0.4.0b
 
